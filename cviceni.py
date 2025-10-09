@@ -14,6 +14,5 @@ if __name__ == "__main__":
     cislo = int(cislo)
     print("Zadane cislo je:", cislo)
 
-    cislo_mensi_nez_3(1)
     cislo_mensi_nez_3(cislo)
     
